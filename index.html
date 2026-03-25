@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+     <h2 class="titulo">Conversor de Moedas</h2>
+
+      <div class="caixa img-box">
+        <img src="img/conversor.png">
+    </div>
+
+    <div class="caixa">
+
+        <div class="grupo">
+            <label>De:</label>
+            <select id="moedaDe">
+                <option value="BRL">BRL</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="JPY">JPY</option>
+                <option value="GBP">GBP</option>
+                <option value="CNY">CNY</option>
+            </select>
+
+            <img id="imgDe" src="https://flagcdn.com/w40/br.png" width="40">
+        </div>
+
+        <br>
+
+        <div class="grupo">
+            <label>Para:</label>
+            <select id="moedaPara">
+                <option value="USD">USD</option>
+                <option value="BRL">BRL</option>
+                <option value="EUR">EUR</option>
+                <option value="JPY">JPY</option>
+                <option value="GBP">GBP</option>
+                <option value="CNY">CNY</option>
+            </select>
+
+            <img id="imgPara" src="https://flagcdn.com/w40/us.png" width="40">
+        </div>
+
+    </div>
+
+    <div class="resultado">
+        <input type="number" id="valor" placeholder="Digite o valor">
+        <button  class="btn-converter" onclick="converter()">Converter</button>
+        <h3 id="resultado"></h3>
+    </div>
+
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
