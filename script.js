@@ -39,7 +39,7 @@ async function converter() {
   }
 
   try {
-    // API gratuita
+
     const url = `https://api.exchangerate-api.com/v4/latest/${de}`;
     const response = await fetch(url);
     const data = await response.json();
