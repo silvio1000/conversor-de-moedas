@@ -20,10 +20,12 @@ function atualizarBandeira(select, img) {
 
 moedaDe.addEventListener("change", () => {
   atualizarBandeira(moedaDe, imgDe);
+  converter();
 });
 
 moedaPara.addEventListener("change", () => {
   atualizarBandeira(moedaPara, imgPara);
+  converter();
 });
 
 
